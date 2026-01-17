@@ -1,0 +1,1 @@
+import{a as e,j as t,R as r,M as s}from"./MyRequestsView-Ml1rnar6.js";/* empty css              */const o=document.getElementById("root");o&&e(o).render(t.jsx(r.StrictMode,{children:t.jsx(s,{onBack:()=>{}})}));

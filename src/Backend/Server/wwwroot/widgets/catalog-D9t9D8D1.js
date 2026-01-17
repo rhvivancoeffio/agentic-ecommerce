@@ -1,0 +1,1 @@
+import{a as e,j as o,R as n}from"./MyRequestsView-Ml1rnar6.js";import{C as i}from"./CatalogWidget-2bBaUrjt.js";typeof window<"u"&&(window.openai=window.openai||{});const t=document.getElementById("root");t&&e(t).render(o.jsx(n.StrictMode,{children:o.jsx(i,{})}));
